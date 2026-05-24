@@ -1,0 +1,240 @@
+/*File name: form.css*/
+/*Ooi Chong Hao DIT/FT/1A/04 P2523330*/
+/* Main colours used*/
+:root {
+  --neon-pink: #ff2ea6;
+  --neon-orange: #ff9b3d;
+  --neon-yellow: #ffe066;
+  --glass: rgba(255, 255, 255, 0.08);
+  --outline: rgba(255, 255, 255, 0.15);
+  --muted: #a6a8ad;
+}
+
+/*Background + typography */
+html,
+body {
+  height: 100%;
+  background: radial-gradient(
+      1200px 600px at 80% 20%,
+      rgba(255, 46, 166, 0.25),
+      transparent 60%
+    ),
+    radial-gradient(
+      1000px 600px at 10% 80%,
+      rgba(255, 155, 61, 0.2),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #0a0a0f, #0e0e16 40%, #0a0a0f);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial;
+}
+
+/* Twinkle overlay (the dots)*/
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.6) 1px,
+    transparent 1px
+  );
+  background-size: 3px 3px;
+  mix-blend-mode: screen;
+  animation: twinkle 6s linear infinite alternate;
+}
+@keyframes twinkle {
+  to {
+    opacity: 0.2;
+    transform: translateY(-1px);
+  }
+}
+
+/*Navbar + brand*/
+.navbar {
+  backdrop-filter: saturate(160%) blur(10px);
+  background: rgba(10, 10, 15, 0.35) !important;
+  border-bottom: 1px solid var(--outline);
+}
+.brand-wordmark {
+  font-family: "Bebas Neue", system-ui;
+  letter-spacing: 0.5px;
+  font-size: 1.6rem;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+.brand-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--neon-pink), var(--neon-orange));
+  color: #111;
+  font-weight: 900;
+}
+
+/* Hero*/
+.hero {
+  min-height: 50svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.hero-title {
+  font-family: "Bebas Neue";
+  font-size: clamp(2.5rem, 5.5vw, 5.5rem);
+  line-height: 0.9;
+  margin-bottom: 0.25em;
+  background: linear-gradient(
+    90deg,
+    var(--neon-pink),
+    var(--neon-orange),
+    var(--neon-yellow)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-sub {
+  color: #d7d9df;
+}
+
+/*  Card*/
+.card-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid var(--outline);
+  border-radius: 1.25rem;
+}
+
+/* Buttons */
+.btn-neon {
+  --bs-btn-color: #111;
+  --bs-btn-hover-color: #111;
+  --bs-btn-active-color: #111;
+  --bs-btn-border-color: transparent;
+  --bs-btn-padding-x: 1.1rem;
+  --bs-btn-padding-y: 0.75rem;
+  --bs-btn-font-weight: 700;
+  border-radius: 999px;
+  background-image: linear-gradient(
+    135deg,
+    var(--neon-pink),
+    var(--neon-orange)
+  );
+  background-color: transparent;
+  box-shadow: 0 0 24px rgba(255, 46, 166, 0.35);
+}
+.btn-neon:hover {
+  background-image: linear-gradient(
+    135deg,
+    var(--neon-orange),
+    var(--neon-yellow)
+  );
+}
+.btn-neon:active {
+  background-image: linear-gradient(
+    135deg,
+    var(--neon-yellow),
+    var(--neon-orange)
+  );
+}
+.btn-ghost {
+  border: 1px solid var(--outline);
+  color: #e8e9ee;
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 0.75rem 1.1rem;
+}
+.btn-ghost:hover {
+  background: var(--glass);
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--outline);
+  color: #eaeaf0;
+}
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 0.25rem rgba(255, 46, 166, 0.2);
+  border-color: rgba(255, 46, 166, 0.6);
+}
+
+/* Star rating */
+.star {
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: transform 0.08s ease;
+}
+.star.active {
+  color: #ffd86b;
+  text-shadow: 0 0 10px rgba(255, 216, 107, 0.6);
+}
+.star:hover {
+  transform: scale(1.1); /*make the stars hover out*/
+}
+
+/*chips*/
+.chip {
+  border: 1px solid var(--outline);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  padding: 0.35rem 0.75rem;
+  cursor: pointer;
+  user-select: none;
+}
+.chip.active {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 46, 166, 0.25),
+    rgba(255, 155, 61, 0.25)
+  );
+  border-color: rgba(255, 46, 166, 0.6);
+}
+
+/*counter, progress and footer*/
+.counter {
+  font-variant-numeric: tabular-nums;
+}
+.progress {
+  height: 0.6rem;
+}
+footer {
+  color: var(--muted);
+}
+
+/*padding*/
+.py-6 {
+  padding-top: 3.5rem !important;
+  padding-bottom: 3.5rem !important;
+}
+
+/*Modal entrance animation */
+.modal.modal-top .modal-dialog {
+  margin: 1rem auto 0;
+}
+.modal.modal-top .modal-dialog {
+  transform: translateY(-25%);
+  transition: transform 0.25s ease-out;
+}
+.modal.modal-top.show .modal-dialog {
+  transform: translateY(0);
+}
+
+/* Centering*/
+#form .row {
+  justify-content: center;
+}
+#neonForm {
+  max-width: 720px;
+  margin-inline: auto;
+}

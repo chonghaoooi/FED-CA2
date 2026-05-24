@@ -1,0 +1,331 @@
+<!--File name: index.html-->
+<!--Ooi Chong Hao DIT/FT/1A/04 P2523330-->
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <title>Learn Bootstrap</title>
+    <meta
+      name="description"
+      content="we teach bootstrap the easy way"
+    >
+    <!--Website icon-credits:https://realfavicongenerator.net/-->
+    <link
+      rel="icon"
+      type="image/png"
+      href="graphics/icon/favicon-96x96.png"
+      sizes="96x96"
+    >
+    <link rel="icon" type="image/svg+xml" href="graphics/icon/favicon.svg" />
+    <link rel="shortcut icon" href="graphics/icon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="graphics/icon/apple-touch-icon.png"
+    >
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="/graphics/icon/site.webmanifest" />
+    <!-- Bootstrap 5.3+ -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    >
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <!-- Nav bar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container py-2">
+        <a class="navbar-brand brand-wordmark" href="#home">
+          <span class="brand-badge">B</span>
+          <span>Learn Bootstrap</span>
+        </a>
+
+        <button
+          class="navbar-toggler ms-auto"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="form.html">Form</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-neon" href="insights.html"
+                ><i class="bi bi-lightning-charge-fill me-1"></i>Start Free</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="home" class="hero">
+      <div class="container hero-content py-5">
+        <div class="row justify-content-center text-center">
+          <div class="col-11 col-lg-9">
+            <h1 class="hero-title">Learn Bootstrap with Ease</h1>
+            <p class="hero-sub mb-4">
+              Learn all About Responsive grids, modern components, and utility
+              classes in the simplest way — all wrapped in a bold neon aesthetic. Zero fluff.
+              Maximum vibes.Simple.Fun
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+              <a href="insights.html" class="btn btn-neon btn-lg px-4"
+                ><i class="bi bi-lightning-charge-fill me-1"></i>Get Started</a
+              >
+              <button
+                class="btn btn-ghost btn-lg px-4"
+                data-bs-toggle="modal"
+                data-bs-target="#videoModal"
+              >
+                <i class="bi bi-play-fill me-1"></i>Watch Overview
+              </button>
+            </div>
+            <div class="mt-4 text-secondary small">Theme inspired by GTA6</div>
+          </div>
+        </div>
+      </div>
+    </header>
+        <!-- Video Modal-->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-black border border-secondary-subtle">
+          <div class="modal-header">
+            <h5 class="modal-title">Bootstrap Overview</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="ratio ratio-16x9">
+            <iframe
+              id="videoFrame"
+              src=""
+              title="Overview video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="modal-footer">
+            <small class="text-secondary"
+              >Credits to: https://www.youtube.com/@WebDevSimplified ❤️
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <!-- TICKER -->
+    <section class="ticker overflow-hidden">
+      <div class="track">
+        <div class="item"><span class="dot"></span> Bootstrap 5 Components</div>
+        <div class="item"><span class="dot"></span> Flexbox & Grid</div>
+        <div class="item"><span class="dot"></span> Responsive Design</div>
+        <div class="item"><span class="dot"></span> Sass Variables</div>
+        <div class="item"><span class="dot"></span> Utility‑First Workflow</div>
+        <div class="item"><span class="dot"></span> Accessibility</div>
+        <div class="item"><span class="dot"></span> Custom Themes</div>
+        <!-- had to duplicate for the loop to work -->
+        <div class="item"><span class="dot"></span> Bootstrap 5 Components</div>
+        <div class="item"><span class="dot"></span> Flexbox & Grid</div>
+        <div class="item"><span class="dot"></span> Responsive Design</div>
+        <div class="item"><span class="dot"></span> Sass Variables</div>
+        <div class="item"><span class="dot"></span> Utility‑First Workflow</div>
+        <div class="item"><span class="dot"></span> Accessibility</div>
+        <div class="item"><span class="dot"></span> Custom Themes</div>
+      </div>
+    </section>
+
+    <!-- Mission & Goals -->
+    <section id="mission" class="py-6">
+      <div class="container">
+        <div class="row mb-4 text-center">
+          <div class="col-lg-10 mx-auto">
+            <h2 class="section-title display-6">Mission & Goals</h2>
+            <p class="text-secondary">What this site is here to do — and how we measure success.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card-glass h-100 p-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span class="icon-badge"><i class="bi bi-bullseye"></i></span>
+                <h5 class="mb-0">Our Mission</h5>
+              </div>
+              <p class="text-secondary">Make modern Bootstrap approachable, fun, and fast to learn — so anyone can prototype and ship beautiful, accessible UIs without getting stuck.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card-glass h-100 p-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span class="icon-badge"><i class="bi bi-flag"></i></span>
+                <h5 class="mb-0">Our Goals</h5>
+              </div>
+              <ul class="multi-col-2 text-secondary mb-0">
+                <li><strong>Clarity:</strong> Teach with real examples before theory.</li>
+                <li><strong>Speed:</strong> Help you produce a polished landing page in a weekend.</li>
+                <li><strong>Accessibility:</strong> Build inclusive interfaces by default.</li>
+                <li><strong>Theming:</strong> Show how to express a brand using aesthetic colours.</li>
+                <li><strong>Community:</strong> Encourage sharing, remixing, and learning together.</li>
+              </ul></ul>
+            </div>
+          </div>
+        </div>
+<!--Simple email Form-->
+        <div class="cta p-4 p-md-5 mt-4">
+          <div class="row align-items-center g-3">
+            <div class="col-lg-8">
+              <h3 class="mb-1" style="font-family:'Bebas Neue',system-ui; letter-spacing:.6px">Get updates as we add lessons</h3>
+              <p class="mb-0 text-secondary">Drop your email and we’ll send new lessons and tips occasionally.</p>
+            </div>
+            <div class="col-lg-4">
+              <form class="d-flex gap-2">
+                <input type="email" class="form-control form-control-lg" placeholder="you@example.com" aria-label="Email" required>
+                <button class="btn btn-neon btn-lg" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- FAQ -->
+    <section id="faq" class="py-6 py-md-7">
+      <div class="container">
+        <div class="row mb-3 text-center">
+          <div class="col-lg-8 mx-auto">
+            <h2 class="display-6" style="font-family: 'Bebas Neue', system-ui">
+              Frequently Asked
+            </h2>
+            <p class="text-secondary">New to Bootstrap? Start here.</p>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAcc">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="q1">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#a1"
+                  >
+                    Do I need prior CSS knowledge?
+                  </button>
+                </h2>
+                <div
+                  id="a1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#faqAcc"
+                >
+                  <div class="accordion-body">
+                    Nope. We explain the Bootstrap mental model so you can build
+                    first and learn CSS concepts alongside.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="q2">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#a2"
+                  >
+                    Is this mobile friendly?
+                  </button>
+                </h2>
+                <div
+                  id="a2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAcc"
+                >
+                  <div class="accordion-body">
+                    Absolutely. Bootstrap is mobile‑first, and our examples
+                    adapt from small to XXL screens seamlessly.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="q3">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#a3"
+                  >
+                    Can I use this template commercially?
+                  </button>
+                </h2>
+                <div
+                  id="a3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAcc"
+                >
+                  <div class="accordion-body">
+                    Yes. This template is original and royalty‑free. Replace
+                    placeholder media and tailor the copy to your brand.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<!--FOOTER-->
+    <footer class="py-5 border-top border-secondary-subtle">
+      <div class="container">
+        <div
+          class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3"
+        >
+          <div class="small">
+            © <span id="year"></span> Learn Bootstrap-Home Page
+          </div>
+          <div class="d-flex gap-3 small">
+            <a class="link-secondary" href="insights.html">Insights</a>
+            <a class="link-secondary" href="form.html">Form</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
